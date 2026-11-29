@@ -388,3 +388,7 @@ Claude 可以自己走完**,不必等 Eric 先登入。**管理者登入**(設�
 ### 【2026-11-28】決議:歸零盲區先不處理(Eric「依建議」)
 - 理由:MM 設備 deviceId 留空、張數仍人工輸入,計數這條路尚未實際使用。
 - 日後現場要接計數時再做:在 `TelemetryPipeline.ShouldWriteLogAsync` 加一條「計數比上次寫入的值小就立刻寫入」,並補測試(現有 `WiseCounterParityTests.Counter_CannotSeeReset_WhenNewValueAlreadyExceedsPrevious` 屆時要改期望值)。
+
+### 【2026-11-29 夜班】T-20261119-03 核對:早已完成,無需改動
+- 契約 exchange 對停用使用者回 400 的文字已於 11-19(commit `838e64f`)改好並 push;實作、設計說明書、測試三方一致,整合契約測試 19 項實跑全過。工單紀錄已補,建議 M-Agent 關單。
+- 回報:`M-Agent/docs/inbox/夜班回報-Printing IoT.md`。今晚沒有程式變更。
