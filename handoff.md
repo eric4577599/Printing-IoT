@@ -395,9 +395,10 @@ Claude 可以自己走完**,不必等 Eric 先登入。**管理者登入**(設�
 
 ### 【2026-11-29 收工】手上無進行中工作
 - 等 Eric:①關閉 T-20261119-03 ②導覽頁待決 5 項(見 `docs/report20261125-1.md` §1)③現場項目(PLC 故障對映 `Error`、計數歸零、角色權限對映)有實機再驗 ④歸零盲區先不處理(11-28 決議)。
-- 未 push:`b1e7f9b` 與本筆。MM `.env` 目前 `MMS_AUTH_MODE=priiot`,回滾見 `docs/report20261125-1.md` §4。
+- ~~未 push:`b1e7f9b` 與本筆~~ 已於 2026-12-02 push。MM `.env` 目前 `MMS_AUTH_MODE=priiot`,回滾見 `docs/report20261125-1.md` §4。
 
 ### 【2026-12-01 夜班】T-20261119-03 第二次核對,已結案
 - 內容 11-19 就完成(commit `838e64f`,已 push);今晚重查契約文字並實跑 Integration 測試 211 項全過,沒有程式變更。
 - 工單 status 已由「待辦」改為「完成」(上次沒改狀態才又被派一次)。回報:`M-Agent/docs/inbox/夜班回報-Printing IoT.md`。
-- 手上無進行中工作。等 Eric:導覽頁待決 5 項(`docs/report20261125-1.md` §1)、現場項目有實機再驗、未 push 的 handoff commit。
+- 手上無進行中工作。等 Eric:導覽頁待決 5 項(`docs/report20261125-1.md` §1)、現場項目有實機再驗。
+- **2026-12-02 更正**:Eric 已親自 push(`536bf64..b43fbfe`)。上方各節的「未 push」記錄(`acb6378`、`eadfcab`、`73263db`、`b1e7f9b`、`e41678d`、`b43fbfe`;MM `9ab5a09`、`61282db`)都已在遠端,不再是待辦。只剩本筆更正的 commit 尚未推。
